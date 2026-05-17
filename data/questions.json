@@ -1,0 +1,56 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the time complexity of binary search?",
+    "options": ["O(n)", "O(log n)", "O(n²)", "O(1)"],
+    "correctIndex": 1,
+    "explanation": "Binary search works by repeatedly halving the search space. Each step eliminates half the remaining elements, giving it a logarithmic time complexity of O(log n).",
+    "category": "Algorithms",
+    "createdAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "q2",
+    "question": "Which HTTP method is used to update an existing resource?",
+    "options": ["GET", "POST", "PUT", "DELETE"],
+    "correctIndex": 2,
+    "explanation": "PUT is the HTTP method used to update or replace an existing resource. POST creates a new resource, GET retrieves a resource, and DELETE removes it.",
+    "category": "Web Development",
+    "createdAt": "2024-01-02T00:00:00Z"
+  },
+  {
+    "id": "q3",
+    "question": "What does CSS stand for?",
+    "options": ["Computer Style Sheets", "Cascading Style Sheets", "Creative Style Syntax", "Colorful Style Sheets"],
+    "correctIndex": 1,
+    "explanation": "CSS stands for Cascading Style Sheets. The 'cascading' refers to the way styles are applied in order of priority from multiple sources.",
+    "category": "Web Development",
+    "createdAt": "2024-01-03T00:00:00Z"
+  },
+  {
+    "id": "q4",
+    "question": "In JavaScript, which keyword declares a block-scoped variable?",
+    "options": ["var", "let", "const", "Both let and const"],
+    "correctIndex": 3,
+    "explanation": "Both 'let' and 'const' declare block-scoped variables in JavaScript. 'var' is function-scoped. 'const' additionally prevents reassignment, while 'let' allows it.",
+    "category": "JavaScript",
+    "createdAt": "2024-01-04T00:00:00Z"
+  },
+  {
+    "id": "q5",
+    "question": "What is the primary purpose of React's useEffect hook?",
+    "options": ["To manage component state", "To perform side effects", "To memoize expensive calculations", "To create custom hooks"],
+    "correctIndex": 1,
+    "explanation": "useEffect is used to perform side effects in functional components — such as data fetching, subscriptions, or manually changing the DOM — after the render is committed to the screen.",
+    "category": "React",
+    "createdAt": "2024-01-05T00:00:00Z"
+  },
+  {
+    "id": "q6",
+    "question": "Which data structure uses LIFO (Last In, First Out) order?",
+    "options": ["Queue", "Stack", "Linked List", "Tree"],
+    "correctIndex": 1,
+    "explanation": "A Stack uses LIFO (Last In, First Out) order. Think of a stack of plates — you add and remove from the top. Queues use FIFO (First In, First Out) order.",
+    "category": "Data Structures",
+    "createdAt": "2024-01-06T00:00:00Z"
+  }
+]
